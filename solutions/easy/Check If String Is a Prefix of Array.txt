@@ -1,0 +1,18 @@
+// Title: Check If String Is a Prefix of Array
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/
+
+        for word in words:
+            if len(word) > len(s) - i:
+                return False
+
+            for ch in word:
+                if s[i] != ch:
+                    return False
+                i += 1
+
+            if i == len(s):
+                return True
+
+        return False
