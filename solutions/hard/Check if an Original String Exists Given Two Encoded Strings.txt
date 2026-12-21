@@ -1,0 +1,18 @@
+// Title: Check if an Original String Exists Given Two Encoded Strings
+            // Difficulty: Hard
+            // Language: Python3
+            // Link: https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
+
+                i))
+            if j < n2 and s2[j].isdigit():
+                return any(solve(i, k, d - v) for k, v in numbers(s2, 
+                j))
+            if d < 0:
+                return i < n1 and solve(i + 1, j, d + 1)  # a letter 
+                of s1 fills an unknown of s2
+            if d > 0:
+                return j < n2 and solve(i, j + 1, d - 1)
+            return i < n1 and j < n2 and s1[i] == s2[j] and solve(i + 
+            1, j + 1, 0)  # two known letters meet
+
+        return solve(0, 0, 0)
