@@ -1,0 +1,15 @@
+// Title: Total Appeal of A String
+            // Difficulty: Hard
+            // Language: Python3
+            // Link: https://leetcode.com/problems/total-appeal-of-a-string/
+
+class Solution:
+    def appealSum(self, s: str) -> int:
+        last = [0] * 26
+        cur = ans = 0
+        for i, ch in enumerate(s):
+            c = ord(ch) - 97
+            cur += i + 1 - last[c]
+            ans += cur
+            last[c] = i + 1
+        return ans
