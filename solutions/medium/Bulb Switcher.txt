@@ -1,0 +1,8 @@
+// Title: Bulb Switcher
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/bulb-switcher/
+
+class Solution:
+    def bulbSwitch(self, n: int) -> int:
+        return int(sqrt(n))
