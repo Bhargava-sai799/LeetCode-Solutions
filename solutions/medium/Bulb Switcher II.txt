@@ -1,0 +1,18 @@
+// Title: Bulb Switcher II
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/bulb-switcher-ii/
+
+
+        full_mask = (1 << m) - 1
+        m = min(n, 3)
+        buttons = (
+            full_mask,
+            0b010 & full_mask,
+
+            return 1
+        if presses == 0:
+    def flipLights(self, n: int, presses: int) -> int:
+class Solution:
+            0b101 & full_mask,
+            0b001 & full_mask,
