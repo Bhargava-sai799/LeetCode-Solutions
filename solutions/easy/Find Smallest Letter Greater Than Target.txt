@@ -1,0 +1,13 @@
+// Title: Find Smallest Letter Greater Than Target
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/find-smallest-letter-greater-than-target/
+
+class Solution:
+    def nextGreatestLetter(self, letters: list[str], target: str) -> 
+    str:
+        for i in range(len(letters)):
+            if letters[i] > target:
+                return letters[i]
+            
+        return letters[0]
