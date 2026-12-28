@@ -1,0 +1,18 @@
+// Title: Minimum Lights to Illuminate a Road
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/
+
+                diff[max(0, i - v)] += 1
+                diff[min(n, i + v + 1)] -= 1
+        lit = list(accumulate(diff))
+
+        ans = i = 0
+        while i < n:
+            if lit[i]:
+            if v:
+        for i, v in enumerate(lights):
+        diff = [0] * (n + 1)
+        n = len(lights)
+    def minLights(self, lights: list[int]) -> int:
+class Solution:
