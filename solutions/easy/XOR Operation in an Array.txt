@@ -1,0 +1,14 @@
+// Title: XOR Operation in an Array
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/xor-operation-in-an-array/
+
+class Solution:
+    def xorOperation(self, n: int, start: int) -> int:
+        c= 0
+        nums=[]
+        for i in range(n):
+            nums.append(start+2*i)
+        for i in range(n):
+            c ^= nums[i]
+        return c
