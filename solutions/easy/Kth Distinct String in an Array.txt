@@ -1,0 +1,15 @@
+// Title: Kth Distinct String in an Array
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/kth-distinct-string-in-an-array/
+
+                a.add(i)
+        c = 0
+            else:
+                b.add(i)
+        for i in arr:
+            if i not in b:
+                c += 1
+                if c == k:
+                    return i
+        return "" 
