@@ -1,0 +1,15 @@
+// Title: Second Largest Digit in a String
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/second-largest-digit-in-a-string/
+
+            if i.isdigit():
+                b.append(int(i))
+        a = sorted(set(b))  
+        
+        if len(a) >= 2:
+            return a[-2]
+                
+        else:
+            return -1
+
